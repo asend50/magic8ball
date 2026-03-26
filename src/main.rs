@@ -1,7 +1,7 @@
 /*
 By: <Asen Doiron>
 Date: 2026-03-26
-Program Details: <The purpose of this program is to allow the user to ask a question and recieve a random answer.>
+Program Details: <The purpose of this program is to allow the user to ask the 8-ball a question and recieve a random answer.>
 */
 
 use rand::{Rng, rng, rngs::ThreadRng};
